@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#f5f6f8" />
+    <title>ANIME REALMS — Art Museum</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <div id="scene"></div>
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark">AR</span><div><strong>ANIME REALMS</strong><small>ART MUSEUM</small></div></div>
+        <button id="uploadBtn" class="primary-btn">＋ Rasm yuklash</button>
+      </header>
+      <div class="hint" id="hint">WASD / joystick — yurish · Sichqoncha yoki barmoq — kamerani aylantirish</div>
+      <div class="bottom-panel">
+        <div class="character-panel">
+          <div class="panel-label">PERSONAJ</div>
+          <div class="characters">
+            <button class="character active" data-character="0"><span class="avatar pink">♡</span><span>Hana</span></button>
+            <button class="character" data-character="1"><span class="avatar white">✿</span><span>Yuki</span></button>
+            <button class="character" data-character="2"><span class="avatar dark">✦</span><span>Ren</span></button>
+            <button class="character" data-character="3"><span class="avatar snow">❄</span><span>Sora</span></button>
+          </div>
+        </div>
+        <div class="joystick-wrap"><div class="joystick" id="joystick"><div class="stick" id="stick"></div></div><small>HARAKAT</small></div>
+      </div>
+      <input id="imageInput" type="file" accept="image/*" multiple hidden />
+      <div id="toast" class="toast"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
